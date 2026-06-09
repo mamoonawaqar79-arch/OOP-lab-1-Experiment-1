@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+// Class
+class Student {
+private:
+    string name;
+    int age;
+
+public:
+    // Constructor
+    Student(string n, int a) {
+        name = n;
+        age = a;
+    }
+
+    // Method
+    void display() {
+        cout << "Name: " << name << endl;
+        cout << "Age: " << age << endl;
+    }
+};
+
+int main() {
+    // Object
+    Student s1("Ali", 20);
+
+    // Calling method
+    s1.display();
+
+    return 0;
+}
